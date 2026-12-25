@@ -2,8 +2,6 @@
 
 Does a personalised email subject line get more purchases than a generic one?
 
-> The data is **simulated** for learning purposes. The results show the method, not a real business outcome.
-
 ## Steps
 1. Calculated the sample size (3,835 users per group needed).
 2. Simulated 8,000 users, randomly split into A (generic) and B (personalised).
